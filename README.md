@@ -11,11 +11,17 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Altium%20Designer-A5915F?style=flat-square" alt="Altium Designer">
   <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32">
+  <img src="https://img.shields.io/badge/STM32CubeIDE-1B5E8C?style=flat-square" alt="STM32CubeIDE">
+  <img src="https://img.shields.io/badge/Arduino-00797D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
   <img src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-00599C?style=flat-square" alt="C and C++">
   <img src="https://img.shields.io/badge/MATLAB%20%2F%20Simulink-B65A1E?style=flat-square" alt="MATLAB and Simulink">
+  <img src="https://img.shields.io/badge/Machine%20learning-5B3F8C?style=flat-square" alt="Machine learning">
   <img src="https://img.shields.io/badge/LTspice-8A1C1C?style=flat-square" alt="LTspice">
   <img src="https://img.shields.io/badge/Keysight%20ADS-3A3A3A?style=flat-square" alt="Keysight ADS">
+  <img src="https://img.shields.io/badge/CST%20Studio-2F5D9B?style=flat-square" alt="CST Studio">
   <img src="https://img.shields.io/badge/CAN%20bus-2D6A4F?style=flat-square" alt="CAN bus">
+  <img src="https://img.shields.io/badge/Premiere%20Pro-4B2A7B?style=flat-square" alt="Premiere Pro">
+  <img src="https://img.shields.io/badge/FL%20Studio-B3541E?style=flat-square" alt="FL Studio">
 </p>
 
 Final-year student at Ankara Yıldırım Beyazıt University, graduating in 2027. I led hardware design for a student team that reached the finals of the TEKNOFEST 2025 International Efficiency Challenge with its Hidromobil car.
