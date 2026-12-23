@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/STM32CubeIDE-1B5E8C?style=flat-square" alt="STM32CubeIDE">
   <img src="https://img.shields.io/badge/Arduino-00797D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
   <img src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-00599C?style=flat-square" alt="C and C++">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/MATLAB%20%2F%20Simulink-B65A1E?style=flat-square" alt="MATLAB and Simulink">
   <img src="https://img.shields.io/badge/Machine%20learning-5B3F8C?style=flat-square" alt="Machine learning">
   <img src="https://img.shields.io/badge/LTspice-8A1C1C?style=flat-square" alt="LTspice">
