@@ -39,7 +39,7 @@ Boards I designed in Altium Designer for two TEKNOFEST vehicle projects. The sch
 
 ## Finding an object with two ultrasonic sensors
 
-My graduation project, done as a team of two. Two servo-mounted HC-SR04 sensors and an overhead camera locate a cylinder on a table, and we compared five ways of doing it in MATLAB.
+My [graduation project](https://github.com/silipi-08/dual-ultrasonic-localization), done as a team of two. Two servo-mounted HC-SR04 sensors locate a cylinder on a table, and an overhead camera locates a flat disc put in its place. We compared five ways of doing it in MATLAB.
 
 <img src="assets/localization-error.svg" width="720" alt="Mean position error in cm. Classical radar 4.86, image CNN 10.67, radar and camera fusion 10.78, radar neural network 11.84, uncalibrated classical camera 27.09">
 
