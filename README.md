@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/mascot.gif" width="440" alt="Voxel ginger cat and grey wolf sitting side by side in Turkish flag capes">
+</p>
+
 <h1 align="center">Kerem Yılmaz Gözütok</h1>
 
 <p align="center">
