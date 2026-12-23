@@ -6,5 +6,5 @@
 <text x="24" y="119">Image CNN</text><rect x="196" y="101" width="170.7" height="26" rx="4" fill="#4f7299"/><text class="v" x="376.7" y="119">10.67</text>
 <text x="24" y="160">Radar + camera fusion</text><rect x="196" y="142" width="172.5" height="26" rx="4" fill="#4f7299"/><text class="v" x="378.5" y="160">10.78</text>
 <text x="24" y="201">Radar neural network</text><rect x="196" y="183" width="189.4" height="26" rx="4" fill="#4f7299"/><text class="v" x="395.4" y="201">11.84</text>
-<text x="24" y="242">Classical camera</text><rect x="196" y="224" width="433.4" height="26" rx="4" fill="#4f7299"/><text class="v" x="639.4" y="242">27.09</text>
+<text x="24" y="235">Classical camera</text><text x="24" y="252" style="font-size:12px">(uncalibrated)</text><rect x="196" y="224" width="433.4" height="26" rx="4" fill="#4f7299"/><text class="v" x="639.4" y="242">27.09</text>
 </svg>

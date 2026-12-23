@@ -37,17 +37,18 @@ Boards I designed in Altium Designer for two TEKNOFEST vehicle projects. The sch
 
 - **Vehicle control unit**: reads the sensors and drives the actuators. The project ended before the board was finished.
 
-## Finding a ball with two ultrasonic sensors
+## Finding an object with two ultrasonic sensors
 
-My graduation project, done as a team of two. Two servo-mounted HC-SR04 sensors and an overhead camera locate a ball on a table, and we compared five ways of doing it in MATLAB.
+My graduation project, done as a team of two. Two servo-mounted HC-SR04 sensors and an overhead camera locate a cylinder on a table, and we compared five ways of doing it in MATLAB.
 
-<img src="assets/localization-error.svg" width="720" alt="Mean position error in cm. Classical radar 4.86, image CNN 10.67, radar and camera fusion 10.78, radar neural network 11.84, classical camera 27.09">
+<img src="assets/localization-error.svg" width="720" alt="Mean position error in cm. Classical radar 4.86, image CNN 10.67, radar and camera fusion 10.78, radar neural network 11.84, uncalibrated classical camera 27.09">
 
-With about 86 training samples, plain triangulation had the lowest position error. The learned models were better at estimating the ball's diameter.
+With about 86 training samples, plain triangulation had the lowest position error. The learned models estimated the diameter better than triangulation, but no better than always guessing the most common size in the test set. The classical camera was not calibrated, which explains most of its error.
 
 ## Coursework
 
 - **[Adaptive cruise control for an electric vehicle](https://github.com/silipi-08/adaptive-cruise-control)**: nonlinear vehicle model linearised around 100 km/h, with a PI speed loop inside a distance-keeping loop. In a 200 s Simulink scenario the car follows a lead vehicle that brakes from 90 to 60 km/h.
+- **[PID tuning with particle swarm optimization](https://github.com/silipi-08/pso-pid-tuning)**: a swarm searches for PID gains in a Simulink model. The best result is only 0.4% better than no control, because the plant is too slow for the 5 rad/s reference.
 - **[Digital halftoning](https://github.com/silipi-08/digital-halftoning)** (group project of three): circular dots and 8×8 Bayer dithering in MATLAB.
 - **[Ultrasonic transducer driver board](https://github.com/silipi-08/ultrasonic-array-driver-board)**: nine-channel 40 kHz board in Altium Designer. The circuit was given with the assignment; I drew the schematic and layout. It has not been manufactured or tested.
 
